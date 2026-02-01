@@ -1,0 +1,36 @@
+# Build results
+[Tt]emp/
+[Oo]bj/
+[Bb]in/
+[Dd]ebug/
+[Rr]elease/
+x64/
+build/
+[Bb]uild/
+
+# Visual Studio
+.vs/
+*.user
+*.userosscache
+*.suo
+
+# NuGet
+packages/
+*.nupkg
+
+# IDEs
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.mp3
+*.wav
+*.qua
+*.txt
+
